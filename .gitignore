@@ -1,0 +1,68 @@
+﻿# compiled output
+/dist/
+/tmp/
+
+# dependencies
+/node_modules/
+/node_modules
+
+# IDEs and editors
+/.idea/
+/.project
+/.classpath
+/.c9/
+/*.launch
+/.settings/
+/.vs/
+/.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+/.sass-cache
+/connect/
+/coverage/*
+/libpeerconnection.log
+/.grunt
+/.angular
+/.angular-cache
+
+# Logs e arquivos de depuração
+Logs/
+logs/
+*.log
+*.logs
+*.log.*
+Logs.txt
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log
+testem.log
+debug.log
+lerna-debug.log
+.pnpm-debug.log
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Angular specific
+.angular/
+.angular-cache/
+.e2e/
+e2e/*.js
+e2e/*.map
+
+# Outros comuns em projetos .NET + Angular
+*.user
+*.suo
+*.userprefs
+*.cache
+*.vs/
+bin/
+obj/
+packages/
+*.pdb
+*.cache
